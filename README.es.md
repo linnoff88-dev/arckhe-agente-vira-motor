@@ -1,6 +1,6 @@
 # Alarma de Errores — audita y propone el arreglo
 
-[![alerta-conserta-motor](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/alerta-conserta-motor/guia/es/)
+[![alerta-conserta-motor](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-vira-motor/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Dejar a un agente de IA libre para crear todo el tiempo sale caro y hace que rep
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/alerta-conserta-motor/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-agente-vira-motor/guia/es/**
 
 <!-- VIDEO-README: entra o link do explicavideo quando publicado -->
 
@@ -32,7 +32,7 @@ No cambies nada ni actives ningún horario todavía. Muéstrame el plan y espera
 
 Un agente libre sirve para lo que es nuevo. Para lo que se repite, gasta demasiado y se equivoca de forma distinta cada vez. Cuando la tarea repetida se convierte en **motor** (pasos fijos + IA solo para juzgar + revisión + una línea en el cuaderno cuando falla), y el motor mejora cada semana con lo que muestra la alerta, los errores repetidos disminuyen, el gasto baja y el resultado es el mismo todos los días.
 
-## La prueba (medida el 20/11/2026, en los 231 proyectos de ARCKHé AI)
+## La prueba (medida el 20/11/2026, en los 231 proyectos de ARCKHÉ AI)
 
 | Qué | Resultado |
 |---|---|
@@ -116,4 +116,4 @@ Una carpeta con `pedido.txt`, `entrada.json` (opcional) y `oculto/checar.py`, qu
 
 ## Licencia
 
-MIT · gratis en [linnoff88-dev.github.io](https://linnoff88-dev.github.io), directamente en internet.
+MIT · gratis en [https://linnoff88-dev.github.io/arckhe-agente-vira-motor](https://linnoff88-dev.github.io/arckhe-agente-vira-motor), directamente en internet.

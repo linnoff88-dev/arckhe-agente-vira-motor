@@ -1,6 +1,6 @@
 # Error Alarm — audits and proposes the fix
 
-[![alerta-conserta-motor](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/alerta-conserta-motor/guia/en/)
+[![alerta-conserta-motor](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-vira-motor/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Leaving an AI agent free to create all the time gets expensive and repeats mista
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/alerta-conserta-motor/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-agente-vira-motor/guia/en/**
 
 <!-- VIDEO-README: entra o link do explicavideo quando publicado -->
 
@@ -32,7 +32,7 @@ Don't change anything or enable any scheduled tasks yet. Show me the plan and wa
 
 A free agent is useful for what is new. For what repeats, it spends too much and makes a different kind of mistake each time. When a repeated task becomes an **engine** (fixed steps + AI only for judgment + checking + one line in the notebook when it fails), and the engine is improved every week based on what the alert shows, repeated errors decrease, spending goes down, and delivery is consistent every day.
 
-## The evidence (measured on 20/11/2026, across ARCKHé AI's 231 projects)
+## The evidence (measured on 20/11/2026, across ARCKHÉ AI's 231 projects)
 
 | What | Result |
 |---|---|
@@ -116,4 +116,4 @@ A folder with `pedido.txt`, `entrada.json` (optional), and `oculto/checar.py`, w
 
 ## License
 
-MIT · free at [linnoff88-dev.github.io](https://linnoff88-dev.github.io), available directly on the internet.
+MIT · free at [https://linnoff88-dev.github.io/arckhe-agente-vira-motor](https://linnoff88-dev.github.io/arckhe-agente-vira-motor), available directly on the internet.
