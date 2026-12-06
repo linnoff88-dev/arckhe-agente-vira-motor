@@ -116,4 +116,4 @@ Una carpeta con `pedido.txt`, `entrada.json` (opcional) y `oculto/checar.py`, qu
 
 ## Licencia
 
-MIT · gratis en [https://linnoff88-dev.github.io/arckhe-agente-vira-motor](https://linnoff88-dev.github.io/arckhe-agente-vira-motor), directamente en internet.
+MIT · gratis en [https://linnoff88-dev.github.io/arckhe-agente-vira-motor/](https://linnoff88-dev.github.io/arckhe-agente-vira-motor/), directamente en internet.

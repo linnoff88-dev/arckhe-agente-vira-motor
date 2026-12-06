@@ -116,4 +116,4 @@ A folder with `pedido.txt`, `entrada.json` (optional), and `oculto/checar.py`, w
 
 ## License
 
-MIT · free at [https://linnoff88-dev.github.io/arckhe-agente-vira-motor](https://linnoff88-dev.github.io/arckhe-agente-vira-motor), available directly on the internet.
+MIT · free at [https://linnoff88-dev.github.io/arckhe-agente-vira-motor/](https://linnoff88-dev.github.io/arckhe-agente-vira-motor/), available directly on the internet.
